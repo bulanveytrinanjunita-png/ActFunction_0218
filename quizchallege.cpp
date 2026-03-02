@@ -10,3 +10,12 @@ void ProsedurInputData()
     cout << "Masukan diagonal 2 : ";
     cin >> d2;
 }
+float ProsedurHitungLuasBerparameter(float d1, float d2)
+{
+    return 0.5 * d1 * d2;
+}
+
+void PrusedurOutput()
+{
+    cout << "Luas Ketupat :" << ProsedurHitungLuasBerparameter(d1, d2);
+}
